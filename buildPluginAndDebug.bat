@@ -1,0 +1,6 @@
+@echo off
+
+md "%APPDATA%\RoundStudio\BedrockBoot2\BedrockBoot.Plugin"
+dotnet publish ./src/Round.SDK/Round.SDK.PluginTools/Round.SDK.PluginTools.csproj -c Release -o ./build/Round.SDK.PluginTools
+powershell ./build/Round.SDK.PluginTools/Round.SDK.PluginTools.exe -b -config ./src/TrafficLightForWindows/TrafficLightForWindows.json
+powershell copy "publish/pack.rplck" "%APPDATA%\RoundStudio\BedrockBoot2\BedrockBoot.Plugin\TrafficLightForWindows.rplck"

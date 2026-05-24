@@ -1,0 +1,14 @@
+{
+  "packName": "TrafficLightForWindows",
+  "packIconPath": "",
+  "packVersion": "1.0.0",
+  "packAuthor": "MinecraftYJQ",
+  "packDescription": "窗口控制按钮的修改，仿 MacOS",
+  "packLicense": "",
+  "packLicenseUrl": "",
+  "packScreenshots": [
+  ],
+  "buildProjectFilePath": "./src/TrafficLightForWindows/TrafficLightForWindows.csproj",
+  "buildOutputPath": "./publish",
+  "bodyFile": "TrafficLightForWindows.dll"
+}
